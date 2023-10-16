@@ -6,6 +6,7 @@ Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Sim
 5 October 2023 <br>
 [10 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023) <br>
 [12 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023) <br>
+[19 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/19-October-2023) <br>
 
 ## Meetings series
 **When:** Weekly every Thursday at 14:00-15:00 AEDT <br>
@@ -23,4 +24,5 @@ Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Sim
 **Technical Lead:** james.bligh@consumerdatastandards.gov.au <br>
 **CX Lead:**  michael.palmyre@consumerdatastandards.gov.au <br>
 **Project Manager:**  terri.mclachlan@consumerdatastandards.gov.au <br>
+
 
