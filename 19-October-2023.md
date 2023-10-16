@@ -40,18 +40,19 @@ A copy of the minutes from this meeting will be published here.
 ### Action Items
 The Action Items arising from the last meeting were:
 
-1. Start work and publish an actual skeleton experimental standard incorporating the CX work into it **[DSB]** 
-1. Participants to provide feedback on the questions presented by the CX Team around the CX flow at the next meeting **[ALL]**
-1. Circulate the CX questions and the CX process flow **[DSB]**
-1. Set up digital tool for all participants to communicate **[DSB]**
-1. Schedule a time for a workshop around mapping out the back-end process for the CX flow **[DSB]**
+1. Circulate the links to the Experimental Standards **[DSB]**
+1. Send CX Template for participants to complete **[DSB]**
+1. Feedback from CX Template to be tabled for discussion at next meeting **[DSB]**
+1. Explore whether Figma can be used for this experiment **[DSB]
+1. Set up page in GitHub Report for Agenda and Minutes **[DSB]**
+1. Terms of Reference to be established **[DSB]** 
 
 ## Progress Reports
-### Technical Standards update
-James Bligh to provide an update on the Simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
+### Technical Update
+James Bligh from the DSB to provide an update on the Experimental Standards from a technical perspective since the last meeting.  
 
-### CX Standards update
-Michael Palmyre to provide an update on the CX Standards. 
+### CX Update
+Michael Palmyre from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
