@@ -1,8 +1,6 @@
 ## Introduction
 Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Simple Account Origination Experiment. 
 
-The purpose of this wiki it to Simple Bank Account Origination Experiment.  
-
 
 ## Agenda & Minutes
 5 October 2023
