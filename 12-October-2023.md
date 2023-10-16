@@ -48,7 +48,7 @@ The Action Items arising from the last meeting were:
 
 ## Progress Reports
 ### Technical Standards update
-James Bligh to provide an update on the simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
+James Bligh to provide an update on the Simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
 
 ### CX Standards update
 Michael Palmyre to provide an update on the CX Standards. 
