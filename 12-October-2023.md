@@ -19,7 +19,7 @@ Phone Conference ID: 153 985 043#
 
 # Agenda
 1. Introductions
-1. Action Items
+1. Minutes & Action Items
 1. Progress Reports 
 Technical update
 CX Standards update
@@ -33,10 +33,11 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ### House Keeping
 ****Recording:**** The meeting will be recorded for note taking purposes only. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@consumerdatastandards.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
 
-### Minutes from meeting
+## Minutes and Action Items
+### Minutes
 A copy of the minutes from this meeting will be published here.  
 
-## Action Items
+#### Action Items
 The Action Items arising from the last meeting were:
 
 1. Start work and publish an actual skeleton experimental standard incorporating the CX work into it **[DSB]** 
