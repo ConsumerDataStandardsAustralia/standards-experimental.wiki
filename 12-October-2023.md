@@ -38,7 +38,7 @@ The Simple Bank Account Origination Experiment Meetings are recorded for note ta
 A copy of the minutes from this meeting will be published here.  
 
 ## Action Items
-The action items arising from the last meeting are:
+The action items arising from the last meeting were:
 
 1. DSB to circulate the links to the Experimental Standards and the GitHub Repo
 1. DSB to circulate the CX assumptions template for feedback
