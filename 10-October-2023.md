@@ -56,7 +56,7 @@ James Bligh provided a presentation from the tech design perspective.
 ### CX Design Presentation
 Michael Palmyre & Eunice Ching presented on the CX Account Origination Process Flow.  
 
-## Alex Bank Presentation
+## Sequence Design Presentation
 John Heaton, from Alex Bank presented on use cases and sequence flows.
 
 ## Any Other Business
