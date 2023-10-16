@@ -36,9 +36,10 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 James Bligh, the Technical Lead of the Data Standards Body (DSB) to provide an overview of the Simple Account Origination Experiment.
 
 ## Establish Ways of Working
+Discussion around the preferred ways of working.
 
 ## How to define the use cases we're targeting 
-Discussion around the use cases the experiment will target. 
+Discussion around the preferred use cases that the experiment will target. 
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
