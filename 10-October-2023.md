@@ -49,13 +49,13 @@ The Action Items arising from the last meeting were:
 
 ## Progress Reports
 ### Technical Standards Presentation
-James Bligh provided a presentation from the tech design perspective. 
+James Bligh from the DSB provide a presentation from the tech design perspective. 
 
 ### CX Design Presentation
-Michael Palmyre & Eunice Ching presented on the CX Account Origination Process Flow.  
+Michael Palmyre & Eunice Ching from the DSB to present on the CX Account Origination Process Flow.  
 
 ## Sequence Design Presentation
-John Heaton, from Alex Bank presented on use cases and sequence flows.
+John Heaton, from Alex Bank to present on use cases and sequence flows.
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
