@@ -2,7 +2,7 @@
 1. Introductions
 1. Action Items
 1. Progress Report 
-1. AOB. 
+1. Any Other Business
 
 ## Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.
