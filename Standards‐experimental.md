@@ -1,7 +1,7 @@
 ## Introduction
-Welcome to the Data Standards Body (DSB) standards-Experimental wiki!   
+Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Simple Account Origination Experiment. 
 
-DSB 
+The purpose of this wiki it to Simple Bank Account Origination Experiment.  
 
 
 ## Documentation 
@@ -15,4 +15,8 @@ DSB
 * [Formal Standards Site](https://consumerdatastandardsaustralia.github.io/standards/) - The published contents of the standards in this repository. This is the formal documentation of the binding standards.
 * [CDR Register Design Documentation](https://consumerdatastandardsaustralia.github.io/standards) - The documentation for the CDR Register is incorporated into the Consumer Data Standards documentation.
 
+## Keep in touch
+Technical Lead:  James Bligh@consumerdatastandards.gov.au
+CX Lead:  michael.palmyre@consumerdatastandards.gov.au 
+Project Manager:  terri.mclachlan@consumerdatastandards.gov.au
 
