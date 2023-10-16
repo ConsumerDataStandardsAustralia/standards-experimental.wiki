@@ -10,7 +10,7 @@ Passcode: PcEa4E <br>
 Join with a video conferencing device <br>
 [teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) <br> 
 Video Conference ID: 136 770 253 0 <br>
-[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1367702530&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
+[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1367702530&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) <br>
 Or call in (audio only) <br>
 [+61 2 9161 1229,,153985043#](tel:+61291611229,,153985043#)   Australia, Sydney 
 Phone Conference ID: 153 985 043# 
