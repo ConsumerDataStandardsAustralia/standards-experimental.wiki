@@ -17,7 +17,7 @@ Phone Conference ID: 153 985 043#
 [Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=153985043) | [Reset PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing) 
 [Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=6aac1371-145a-496d-8fda-39700c65f7e0&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4@thread.v2&messageId=0&language=en-US)
 
-## Agenda
+# Agenda
 1. Introductions
 1. Action Items
 1. Progress Report 
@@ -25,7 +25,8 @@ Technical update
 CX Standards update
 1. Any Other Business
 
-## Acknowledgement of Country
+## Introductions
+### Acknowledgement of Country
 We acknowledge the Traditional Custodians of the various lands on which we work today and the Aboriginal and Torres Strait Islander people participating in this call.
 
 We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
