@@ -5,7 +5,7 @@ Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Sim
 ## Agenda & Minutes
 5 October 2023
 10 October 2023
-[12 O](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023)
+[12 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023)
 
 ## Meetings series
 **When:** Weekly every Thursday at 14:00-15:00 AEDT 
