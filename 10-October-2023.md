@@ -23,7 +23,7 @@ Phone Conference ID: 562 243 873#
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023#introductions)
 1. [Minutes & Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023#minutes-and-action-items)
-1. Progress Reports: <br>
+1. [Progress Reports](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023#progress-reports)
 Technical Design Presentation <br>
 CX Design Presentation 
 1. Sequence Design Presentation
