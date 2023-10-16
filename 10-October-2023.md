@@ -44,7 +44,10 @@ A copy of the minutes from this meeting will be published here.
 ### Action Items
 The Action Items arising from the last meeting were:
 
-1. xx
+1. Tech Team to present from a tech design perspective at next meeting **[DSB]**
+1. CX Team to present on the CX Account Origination Process Flow and work to date at next meeting **[DSB]**
+1. Alex Bank to present on the sequence diagram at next meeting **[ALEX BANK}**
+1. Set up recurring weekly meetings **[DSB]**
 
 ## Progress Reports
 ### Technical Standards Presentation
