@@ -20,7 +20,7 @@ Phone Conference ID: 153 985 043#
 # Agenda
 1. Introductions
 1. Action Items
-1. Progress Report 
+1. Progress Reports 
 Technical update
 CX Standards update
 1. Any Other Business
