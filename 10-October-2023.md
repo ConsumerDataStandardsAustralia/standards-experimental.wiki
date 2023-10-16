@@ -48,7 +48,7 @@ The Action Items arising from the last meeting were:
 
 ## Progress Reports
 ### Technical Standards Presentation
-James Bligh provided a presentation around the tech design perspective. 
+James Bligh provided a presentation from the tech design perspective. 
 
 ### CX Design Presentation
 Michael Palmyre & Eunice Ching presented on the CX Account Origination Process Flow.  
