@@ -4,14 +4,14 @@
 **Location:** Microsoft Teams <br>
 **Meeting Details:**
 Join on your computer, mobile app or room device 
-[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTQzZGM4NDYtMjk3NC00NzM1LTg3OGQtZTczZmM3Nzc3NzVj%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d) 
-Meeting ID: 414 163 547 440 
-Passcode: KgwKS6 
-[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting)
-Join with a video conferencing device 
-[teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) 
-Video Conference ID: 133 378 609 1 
-[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1333786091&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
+[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTQzZGM4NDYtMjk3NC00NzM1LTg3OGQtZTczZmM3Nzc3NzVj%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d) <br>
+Meeting ID: 414 163 547 440 <br>
+Passcode: KgwKS6 <br>
+[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting) <br>
+Join with a video conferencing device <br>
+[teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) <br> 
+Video Conference ID: 133 378 609 1 <br>
+[Alternate VTC instructions](https://vc.treasury.gov.au/teams/? conf=1333786091&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
 Or call in (audio only) 
 [+61 2 9161 1229,,562243873#](tel:+61291611229,,562243873#)   Australia, Sydney 
 Phone Conference ID: 562 243 873# 
