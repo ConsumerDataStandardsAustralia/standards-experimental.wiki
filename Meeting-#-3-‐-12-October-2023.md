@@ -4,6 +4,18 @@
 **Location:** Microsoft Teams
 **Meeting Details:** Join on your computer, mobile app or room device 
 [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d)
+Meeting ID: 411 874 999 823 
+Passcode: PcEa4E 
+[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting)
+Join with a video conferencing device 
+[teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) 
+Video Conference ID: 136 770 253 0 
+[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1367702530&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
+Or call in (audio only) 
+[+61 2 9161 1229,,153985043#](tel:+61291611229,,153985043#)   Australia, Sydney 
+Phone Conference ID: 153 985 043# 
+[Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=153985043) | [Reset PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing) 
+[Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=6aac1371-145a-496d-8fda-39700c65f7e0&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4@thread.v2&messageId=0&language=en-US)
 
 
 1. Introductions
