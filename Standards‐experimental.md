@@ -7,8 +7,8 @@ DSB
 ## Documentation 
 
 ## Meetings series
-When:  Weekly every Thursday at 2pm-3pm AEDT 
-Location: Microsoft Teams
+**When: ** Weekly every Thursday at 2pm-3pm AEDT 
+**Location:** Microsoft Teams
 
 ## Further Information 
 * [Data Standards Body Web Site](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
