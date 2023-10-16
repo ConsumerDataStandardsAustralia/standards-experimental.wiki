@@ -1,6 +1,6 @@
 ## Agenda & Minutes
 
-
+**When:  Weekly every Thursday at 2pm-3pm AEDT**
 1. Introductions
 1. Action Items
 1. Progress Report 
