@@ -10,8 +10,8 @@ Passcode: KgwKS6 <br>
 [Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting) <br>
 Join with a video conferencing device <br>
 [teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) <br> 
-Video Conference ID: 133 378 609 1 <br>
-[Alternate VTC instructions](https://vc.treasury.gov.au/teams/? conf=1333786091&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
+Video Conference ID: 133 378 609 1 
+[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1333786091&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
 Or call in (audio only) 
 [+61 2 9161 1229,,562243873#](tel:+61291611229,,562243873#)   Australia, Sydney 
 Phone Conference ID: 562 243 873# 
