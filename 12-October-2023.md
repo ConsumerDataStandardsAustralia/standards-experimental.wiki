@@ -18,7 +18,7 @@ Phone Conference ID: 153 985 043# <br>
 [Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=6aac1371-145a-496d-8fda-39700c65f7e0&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4@thread.v2&messageId=0&language=en-US)
 
 # Agenda
-1. Introductions
+1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#introductions)
 1. Minutes & Action Items
 1. Progress Reports <br>
 Technical update <br>
