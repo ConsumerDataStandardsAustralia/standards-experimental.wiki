@@ -35,7 +35,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 The Simple Bank Account Origination Experiment Meetings are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@consumerdatastandards.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
 
 ### Minutes from meeting
-A copy of the minutes from this meeting can be found here.
+A copy of the minutes from this meeting will be published here.  
 
 ## Action Items
 The action items arising from the last meeting are:
