@@ -1,6 +1,7 @@
 #  Meeting Details
 
 **When:** Weekly every Thursday at 2pm-3pm AEDT
+
 **Location:** Microsoft Teams
 **Meeting Details:** Join on your computer, mobile app or room device 
 [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d)
