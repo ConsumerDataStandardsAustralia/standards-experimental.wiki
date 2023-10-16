@@ -19,7 +19,7 @@ Phone Conference ID: 317 768 606# <br>
 
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#introductions)
-1. Experiment Overivew <br>
+1. Experiment Overview <br>
 1. Establish ways of working <br>
 1. How to define the use cases we're targeting <br> 
 1. Any Other Business
@@ -32,25 +32,12 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ### House Keeping
 ****Recording:**** The meeting will be recorded for note taking purposes only. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@consumerdatastandards.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
 
-## Minutes and Action Items
-### Minutes
-A copy of the minutes from this meeting will be published here.  
+## Experiment Overview
+xx
 
-### Action Items
-The Action Items arising from the last meeting were:
+## Establish Ways of Working
 
-1. Start work and publish an actual skeleton experimental standard incorporating the CX work into it **[DSB]** 
-1. Participants to provide feedback on the questions presented by the CX Team around the CX flow at the next meeting **[ALL]**
-1. Circulate the CX questions and the CX process flow **[DSB]**
-1. Set up digital tool for all participants to communicate **[DSB]**
-1. Schedule a time for a workshop around mapping out the back-end process for the CX flow **[DSB]**
-
-## Progress Reports
-### Technical Standards update
-James Bligh to provide an update on the Simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
-
-### CX Standards update
-Michael Palmyre to provide an update on the CX Standards. 
+## How to define the use cases we're targeting 
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
