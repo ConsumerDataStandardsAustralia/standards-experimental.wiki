@@ -44,18 +44,17 @@ A copy of the minutes from this meeting will be published here.
 ### Action Items
 The Action Items arising from the last meeting were:
 
-1. Start work and publish an actual skeleton experimental standard incorporating the CX work into it **[DSB]** 
-1. Participants to provide feedback on the questions presented by the CX Team around the CX flow at the next meeting **[ALL]**
-1. Circulate the CX questions and the CX process flow **[DSB]**
-1. Set up digital tool for all participants to communicate **[DSB]**
-1. Schedule a time for a workshop around mapping out the back-end process for the CX flow **[DSB]**
+1. xx
 
 ## Progress Reports
-### Technical Standards update
-James Bligh to provide an update on the simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
+### Technical Standards Presentation
+James Bligh provided a presentation around the tech design perspective. 
 
-### CX Standards update
-Michael Palmyre to provide an update on the CX Standards. 
+### CX Design Presentation
+Michael Palmyre & Eunice Ching presented on the CX Account Origination Process Flow.  
+
+## Alex Bank Presentation
+John Heaton, from Alex Bank presented on use cases and sequence flows.
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
