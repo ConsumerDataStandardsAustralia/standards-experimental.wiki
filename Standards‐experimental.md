@@ -1,7 +1,3 @@
-Welcome to the standards-experimental wiki!
-
-
-
 ## Introduction
 Welcome to the Data Standards Body (DSB) standards-Experimental wiki!   
 
