@@ -8,7 +8,7 @@ Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Sim
 [12 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023) <br>
 
 ## Meetings series
-**When:** Weekly every Thursday at 14:00-15:00 AEDT 
+**When:** Weekly every Thursday at 14:00-15:00 AEDT <br>
 **Location:** Microsoft Teams
 
 ## Further Information 
