@@ -38,8 +38,8 @@ James Bligh, the Technical Lead of the Data Standards Body (DSB) to provide an o
 ## Establish Ways of Working
 Discussion around the preferred ways of working.
 
-## How to define the use cases we're targeting 
-Discussion around the preferred use cases that the experiment will target. 
+## Defining the Use Cases 
+Discussion around how to define the use cases we're targeting 
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
