@@ -51,6 +51,9 @@ Michael Palmyre to provide an update on the CX Standards.
 ## Any Other Business
 Attendees are invited to raise topics related to the experiment.
 
+### Minutes from meeting
+A copy of the minutes from this meeting can be found here.
+
 ### Useful Links 
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
  
