@@ -40,10 +40,12 @@ A copy of the minutes from this meeting will be published here.
 ## Action Items
 The action items arising from the last meeting are:
 
-XX
-XX
-XX
-XX
+1. DSB to circulate the links to the Experimental Standards and the GitHub Repo
+1. DSB to circulate the CX assumptions template for feedback
+1. Feedback on CX assumptions to be tabled for discussion at next meeting 
+1. DSB to investigate using Figma for this experiment
+1. DSB to set up page in GitHub Repo for Agenda and Minutes
+1. Terms of Reference to be established
 
 ## Progress Reports
 ### Technical Standards update
