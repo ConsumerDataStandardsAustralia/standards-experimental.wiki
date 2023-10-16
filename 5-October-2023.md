@@ -3,16 +3,16 @@
 **When:** Thursday 5 October from 1pm-2pm AEDT <br> 
 **Location:** Microsoft Teams <br>
 **Meeting Details** Join on your computer, mobile app or room device 
-[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YmE5MzRiODQtM2I1ZS00ZjNmLTllMmItZThiYmQ3Njk4YTc5%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d) 
-Meeting ID: 477 275 160 373 
-Passcode: 3QHYZW 
-[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting)
-Join with a video conferencing device 
-[teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) 
-Video Conference ID: 135 944 810 5 
-[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1359448105&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) 
-Or call in (audio only) 
-[+61 2 9161 1229,,317768606#](tel:+61291611229,,317768606#)   Australia, Sydney 
+[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YmE5MzRiODQtM2I1ZS00ZjNmLTllMmItZThiYmQ3Njk4YTc5%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d) <br> 
+Meeting ID: 477 275 160 373 <br> 
+Passcode: 3QHYZW <br> 
+[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting) <br> 
+Join with a video conferencing device <br> 
+[teams@vc.treasury.gov.au](mailto:teams@vc.treasury.gov.au) <br> 
+Video Conference ID: 135 944 810 5 <br> 
+[Alternate VTC instructions](https://vc.treasury.gov.au/teams/?conf=1359448105&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w) <br> 
+Or call in (audio only) <br> 
+[+61 2 9161 1229,,317768606#](tel:+61291611229,,317768606#)   Australia, Sydney <br> 
 Phone Conference ID: 317 768 606# 
 [Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=317768606) | [Reset PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing) 
 [Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=6aac1371-145a-496d-8fda-39700c65f7e0&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_YmE5MzRiODQtM2I1ZS00ZjNmLTllMmItZThiYmQ3Njk4YTc5@thread.v2&messageId=0&language=en-US)
