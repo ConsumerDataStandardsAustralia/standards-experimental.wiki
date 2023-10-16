@@ -18,7 +18,7 @@ The purpose of this wiki it to Simple Bank Account Origination Experiment.
 * [CDR Register Design Documentation](https://consumerdatastandardsaustralia.github.io/standards) - The documentation for the CDR Register is incorporated into the Consumer Data Standards documentation.
 
 ## Keep in touch
-Technical Lead:  James Bligh@consumerdatastandards.gov.au
-CX Lead:  michael.palmyre@consumerdatastandards.gov.au 
-Project Manager:  terri.mclachlan@consumerdatastandards.gov.au
+**Technical Lead: ** James Bligh@consumerdatastandards.gov.au
+**CX Lead:**  michael.palmyre@consumerdatastandards.gov.au 
+**Project Manager:**  terri.mclachlan@consumerdatastandards.gov.au
 
