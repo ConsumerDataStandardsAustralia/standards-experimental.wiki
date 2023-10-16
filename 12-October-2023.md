@@ -22,7 +22,7 @@ Phone Conference ID: 153 985 043# <br>
 1. [Minutes & Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#minutes-and-action-items)
 1. [Progress Reports](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#progress-reports) <br>
 [Technical Update](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#technical-standards-update) <br>
-CX Standards update
+[CX Standards Update](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#cx-standards-update)
 1. Any Other Business
 
 ## Introductions
