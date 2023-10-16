@@ -14,7 +14,7 @@ Video Conference ID: 136 770 253 0 <br>
 Or call in (audio only) <br>
 [+61 2 9161 1229,,153985043#](tel:+61291611229,,153985043#)   Australia, Sydney <br>
 Phone Conference ID: 153 985 043# <br>
-[Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=153985043) | [Reset PIN] |(https://dialin.teams.microsoft.com/usp/pstnconferencing) 
+[Find a local number](https://dialin.teams.microsoft.com/f7999197-2159-47cc-a598-0cf6791a5874?id=153985043) | [Reset PIN] (https://dialin.teams.microsoft.com/usp/pstnconferencing) 
 [Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=6aac1371-145a-496d-8fda-39700c65f7e0&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4@thread.v2&messageId=0&language=en-US)
 
 # Agenda
