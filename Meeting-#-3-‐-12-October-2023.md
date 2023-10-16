@@ -1,4 +1,4 @@
-Agenda## 
+## Agenda 
 1. Introductions
 1. Action Items
 1. Progress Report 
