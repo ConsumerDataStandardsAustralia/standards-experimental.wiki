@@ -11,7 +11,7 @@ The purpose of this wiki it to Simple Bank Account Origination Experiment.
 **Location:** Microsoft Teams
 
 ## Further Information 
-* [Simple Bank Account Origination Standard](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html) - The current version of the standards
+* [Simple Bank Account Origination Standard](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html) - The current version of the experimental standard
 * [Consumer Data Standards - Experimental Standards](https://github.com/ConsumerDataStandardsAustralia/standards-experimental) - GitHub Repo
 * [Data Standards Body Web Site](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
 * [Formal Standards Site](https://consumerdatastandardsaustralia.github.io/standards/) - The published contents of the standards in this repository. This is the formal documentation of the binding standards.
