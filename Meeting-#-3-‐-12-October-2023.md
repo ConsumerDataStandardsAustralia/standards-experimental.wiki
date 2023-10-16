@@ -2,8 +2,8 @@
 1. Introductions
 1. Action Items
 1. Progress Report 
-1. > Technical update
-1. > CX Standards update
+Technical update
+CX Standards update
 1. Any Other Business
 
 ## Acknowledgement of Country
