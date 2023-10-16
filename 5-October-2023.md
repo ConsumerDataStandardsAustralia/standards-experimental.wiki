@@ -33,11 +33,12 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ****Recording:**** The meeting will be recorded for note taking purposes only. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@consumerdatastandards.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
 
 ## Experiment Overview
-xx
+James Bligh, the Technical Lead of the Data Standards Body (DSB) to provide an overview of the Simple Account Origination Experiment.
 
 ## Establish Ways of Working
 
 ## How to define the use cases we're targeting 
+Discussion around the use cases the experiment will target. 
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
