@@ -1,4 +1,4 @@
-## Agenda & Minutes
+#  Agenda & Minutes
 
 **When:** Weekly every Thursday at 2pm-3pm AEDT
 **Location:** Microsoft Teams
