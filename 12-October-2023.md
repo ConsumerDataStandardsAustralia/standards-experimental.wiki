@@ -33,6 +33,10 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ### House Keeping
 ****Recording****
 The Simple Bank Account Origination Experiment Meetings are recorded for note taking purposes. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@consumerdatastandards.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
+
+### Minutes from meeting
+A copy of the minutes from this meeting can be found here.
+
 ## Action Items
 The action items arising from the last meeting are:
 
@@ -51,8 +55,7 @@ Michael Palmyre to provide an update on the CX Standards.
 ## Any Other Business
 Attendees are invited to raise topics related to the experiment.
 
-### Minutes from meeting
-A copy of the minutes from this meeting can be found here.
+
 
 ### Useful Links 
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
