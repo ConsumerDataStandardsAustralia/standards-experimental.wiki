@@ -23,7 +23,7 @@ Phone Conference ID: 562 243 873#
 # Agenda
 1. Introductions
 1. Minutes & Action Items
-1. Progress Reports <br>
+1. Progress Reports: <br>
 Technical Design Presentation <br>
 CX Design Presentation 
 1. Sequence Design Presentation
