@@ -7,7 +7,7 @@ DSB
 ## Documentation 
 
 ## Meetings series
-**When:** Weekly every Thursday at 3pm-4:30pm AEDT (2pm-3:30pm AEST)  
+**When:** Weekly every Thursday at 14:00-15:00 AEDT 
 **Location:** Microsoft Teams
 
 ## Further Information 
