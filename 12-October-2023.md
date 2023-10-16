@@ -20,7 +20,7 @@ Phone Conference ID: 153 985 043# <br>
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#introductions)
 1. [Minutes & Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#minutes-and-action-items)
-1. Progress Reports <br>
+1. [Progress Reports](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#progress-reports)
 Technical update <br>
 CX Standards update
 1. Any Other Business
