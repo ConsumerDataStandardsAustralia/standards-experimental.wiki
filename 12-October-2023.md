@@ -40,12 +40,11 @@ A copy of the minutes from this meeting will be published here.
 ## Action Items
 The action items arising from the last meeting were:
 
-1. DSB to circulate the links to the Experimental Standards and the GitHub Repo
-1. DSB to circulate the CX assumptions template for feedback
-1. Feedback on CX assumptions to be tabled for discussion at next meeting 
-1. DSB to investigate using Figma for this experiment
-1. DSB to set up page in GitHub Repo for Agenda and Minutes
-1. Terms of Reference to be established
+1. Start work and publish an actual skeleton experimental standard incorporating the CX work into it - **DSB** 
+1. Participants to provide feedback on the questions presented by the CX Team around the CX flow at the next meeting **ALL**
+1. Circulate the CX questions and the CX process flow **DSB**
+1. Set up digital tool for all participants to communicate **DSB**
+1. Schedule a time for a workshop around mapping out the back-end process for the CX flow **DSB**
 
 ## Progress Reports
 ### Technical Standards update
