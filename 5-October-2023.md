@@ -19,11 +19,10 @@ Phone Conference ID: 317 768 606# <br>
 
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#introductions)
-1. [Minutes & Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#minutes-and-action-items)
-1. [Progress Reports](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#progress-reports) <br>
-[Technical Update](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#technical-standards-update) <br>
-[CX Standards Update](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#cx-standards-update)
-1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023#any-other-business)
+1. Experiment Overivew <br>
+1. Establish ways of working <br>
+1. How to define the use cases we're targeting <br> 
+1. Any Other Business
 
 ## Introductions
 ### Acknowledgement of Country
