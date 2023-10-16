@@ -24,8 +24,9 @@ Phone Conference ID: 562 243 873#
 1. Introductions
 1. Minutes & Action Items
 1. Progress Reports 
-Technical update
-CX Standards update
+Technical Design Presentation 
+CX Design Presentation 
+1. Sequence Design Presentation
 1. Any Other Business
 
 ## Introductions
