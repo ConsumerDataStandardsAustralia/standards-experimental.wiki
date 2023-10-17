@@ -45,10 +45,10 @@ The Action Items arising from the last meeting were:
 1. Schedule a time for a workshop around mapping out the back-end process for the CX flow **[DSB]**
 
 ## Progress Reports
-### Technical Standards update
+### Technical Update
 James Bligh from the DSB to provide an update on the Simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
 
-### CX Standards update
+### CX Update
 Michael Palmyre from the DSB to provide an update on the CX Standards. 
 
 ## Any Other Business
