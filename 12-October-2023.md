@@ -49,7 +49,7 @@ The Action Items arising from the last meeting were:
 James Bligh from the DSB to provide an update on the Simple Bank Account Origination Experimental Standards - current [current Version 0.0.1](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html)
 
 ### CX Update
-Michael Palmyre from the DSB to provide an update from a CX perspective.
+Michael Palmyre from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting.
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
