@@ -19,6 +19,9 @@ Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Sim
 * [Formal Standards Site](https://consumerdatastandardsaustralia.github.io/standards/) - The published contents of the standards in this repository. This is the formal documentation of the binding standards.
 * [CDR Register Design Documentation](https://consumerdatastandardsaustralia.github.io/standards) - The documentation for the CDR Register is incorporated into the Consumer Data Standards documentation.
 
+## Terms of Reference 
+The Terms of Reference can be viewed here.
+
 ## Keep in touch
 
 **Technical Lead:** james.bligh@consumerdatastandards.gov.au <br>
