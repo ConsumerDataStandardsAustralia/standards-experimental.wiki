@@ -39,7 +39,7 @@ A copy of the minutes from this meeting will be published here.
 The Action Items arising from the last meeting were:
 
 1. Circulate the links to the Experimental Standards **[DSB]**
-1. Send CX Template for participants to complete **[DSB]**
+1. Send CX blueprint template for each organisation to complete **[DSB]**
 1. Feedback from CX Template to be tabled for discussion at next meeting **[DSB]**
 1. Explore whether Figma can be used for this experiment **[DSB]**
 1. Set up page in GitHub Repo for Agenda and Minutes **[DSB]**
