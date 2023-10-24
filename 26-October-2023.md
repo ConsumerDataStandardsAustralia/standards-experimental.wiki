@@ -46,7 +46,7 @@ The Action Items arising from the last meeting were:
 James Bligh from the DSB to provide an update on the Experimental Standards from a technical perspective since the last meeting.  
 
 ### CX Update
-Eunice Ching from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting including an update on the input provided by participants from the [blueprint templates](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination?type=whiteboard&node-id=0%3A1&t=jQ80umaKs0QLNeqq-1).  
+Eunice Ching from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting including an update on the input provided by participants on the [blueprint templates](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination?type=whiteboard&node-id=0%3A1&t=jQ80umaKs0QLNeqq-1).  
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
