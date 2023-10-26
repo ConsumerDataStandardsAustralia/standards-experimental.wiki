@@ -10,7 +10,7 @@ The goals of the Account Origination Experiment is:
 ## Meetings
 Weekly status meeting have been established to maintain momentum.  They are held on a Thursday from 14:00 to 15:00 AEDT and are held via Microsoft Teams. 
 <br> 
-<br>Agendas, Action Items & Minutes for each meeting will be publicly available and can be accessed by the relevant meeting link.    
+<br>Agendas, Action Items & Minutes from each meeting will be publicly available and can be accessed by the relevant meeting link.    
 
 ## Terms of Reference 
 The Terms of Reference can be viewed here.
