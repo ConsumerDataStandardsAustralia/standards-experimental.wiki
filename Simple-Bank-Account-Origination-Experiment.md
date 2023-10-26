@@ -3,6 +3,10 @@ Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Sim
 
 
 ## Meetings
+Weekly status meeting have been established and are held every Thursday from 14:00 to 15:00 AEDT via Microsoft Teams.  
+Agendas, Action Items & Minutes for each meeting will be publicly available and can be viewed via clicking on the relevant meeting.    
+
+
 [5 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/5-October-2023) <br>
 [10 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023) <br>
 [12 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023) <br>
