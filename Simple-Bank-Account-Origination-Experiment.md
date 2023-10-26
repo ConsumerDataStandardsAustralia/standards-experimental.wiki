@@ -1,7 +1,7 @@
 ## Introduction
 Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Simple Account Origination Experiment. 
 
-The goals of the experiment is to:
+The goals of the Account Origination Experiment is to:
 
 * To find, through practical means, the best way to develop bank account opening via APIs in the context of the CDR.  Note that account opening in this context only involves the process of applying for a new account and therefore does not include the closing of an existing account or the transfer of money to the new account.
 * Identify any specific barriers to implement an approach that is optimal both for consumers and participants.  Depending on the barriers encountered this insight can be used to inform the future development of the CDR.
