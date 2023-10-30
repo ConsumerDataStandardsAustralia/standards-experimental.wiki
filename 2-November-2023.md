@@ -50,7 +50,7 @@ James Bligh from the DSB to provide an update on the Experimental Standards from
 Michael Palmyre from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
 
 #### Account Origination Flow 
-Participant invited to share their high level points from the [blueprint templates](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination?type=whiteboard&node-id=0%3A1&t=jQ80umaKs0QLNeqq-1).  
+Participants invited to share their high level points from the [blueprint templates](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination?type=whiteboard&node-id=0%3A1&t=jQ80umaKs0QLNeqq-1).  
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
