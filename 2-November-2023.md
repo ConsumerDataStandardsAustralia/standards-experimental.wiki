@@ -38,8 +38,8 @@ A copy of the minutes from this meeting will be published here.
 ### Action Items
 The Action Items arising from the last meeting were:
 
-1. Participants to complete the Future State Blueprint Template prior to the next meeting 
-1. Provide feedback on the Terms of Reference 
+1. DSB to create a new section in standards called "Future Modifications"
+1. Updated Terms of Reference to be circulated 
 
 ## Progress Reports
 ### Technical Update
