@@ -52,7 +52,7 @@ Michael Palmyre from the DSB to provide an update on the Experimental Standards 
 #### Account Origination Flow 
 Participants invited to share their high level points from the [blueprint templates](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination?type=whiteboard&node-id=0%3A1&t=jQ80umaKs0QLNeqq-1).  
 
-#### Standards Update
+### Recent Standards Update
 James Bligh from the DSB to walk through some recent updates to the experimental standards by participants.  
 
 ## Any Other Business
