@@ -13,7 +13,7 @@ Weekly status meeting have been established to maintain momentum.  They are held
 <br>Agendas, Action Items & Minutes from each meeting will be publicly available and can be accessed by the relevant meeting link.    
 
 ## Terms of Reference 
-The Terms of Reference can be viewed here.
+The Terms of Reference can be viewed [here](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-11/Terms%20of%20Reference_Final.pdf).
 
 ## Further Information 
 * [Simple Bank Account Origination Standard](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html) - The current version of the experimental standard
