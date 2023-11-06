@@ -36,10 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-The Action Items arising from the last meeting were:
-
-1. TBC
-1. TBC
+There were no Action Items from the last meeting.  
 
 ## Progress Reports
 ### Technical Update
