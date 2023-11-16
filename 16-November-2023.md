@@ -43,7 +43,7 @@ There were no Action Items from the last meeting.
 Tech update deferred to next week's meeting.  
 
 ### CX Update
-DSB's CX team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
+CX team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
