@@ -40,11 +40,11 @@ There were no Action Items from the last meeting.
 
 ## Progress Reports
 ### Technical Update
-James Bligh from the DSB to provide an update on the Experimental Standards from a technical perspective since the last meeting.  
+Tech update deferred to next week's meeting.  
 
 ### CX Update
 #### General 
-Michael Palmyre from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
+DSB's CX team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
