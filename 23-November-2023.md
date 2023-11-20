@@ -36,7 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-xxxxxxx 
+* DSB to seek feedback on when the last meeting should be held for 2023 and when we should recomemnce in 2024
 
 ## Progress Reports
 ### Technical Update
