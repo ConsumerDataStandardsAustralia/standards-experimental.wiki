@@ -43,7 +43,6 @@ A copy of the minutes from this meeting will be published here.
 James Bligh from the DSB to provide an update on the Experimental Standards from a technical perspective since the last meeting.  
 
 ### CX Update
-#### General 
 Michael Palmyre from the DSB to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
 
 ## Any Other Business
