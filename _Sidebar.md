@@ -13,3 +13,4 @@
 * [2 November 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/2-November-2023)
 * [9 November 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/9-November-2023)
 * [16 November 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/16-November-2023)
+* [23 November 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/23-November-2023)
