@@ -40,7 +40,7 @@ No Action Items arising from the last meeting.
 
 ## Progress Reports
 ### Technical Update
-Tech updated deferred to next meeting. 
+Tech Team to provide an update on the Experimental Standards from a Tech perspective since the last meeting.  
 
 ### CX Update
 CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
