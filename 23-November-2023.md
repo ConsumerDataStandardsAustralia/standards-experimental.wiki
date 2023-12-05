@@ -33,7 +33,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Minutes and Action Items
 ### Minutes
-A copy of the minutes from this meeting will be published here.  
+A copy of the minutes from this meeting will be published [here.](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-12/231123_Meeting%20No%209_Minutes.pdf).  
 
 ### Action Items
 * DSB to seek feedback on when the last meeting should be held for 2023 and when we should recommence in 2024
