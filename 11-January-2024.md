@@ -18,10 +18,10 @@ Phone Conference ID: 153 985 043# <br>
 [Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=6aac1371-145a-496d-8fda-39700c65f7e0&tenantId=214f1646-2021-47cc-8397-e3d3a7ba7d9d&threadId=19_meeting_OTY2MWU4NjAtNDkwNC00Y2FjLWI4MTUtYmEyNTJkNjJlNTQ4@thread.v2&messageId=0&language=en-US)
 
 # Agenda
-1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/14-December-2023#introductions)
-1. [Minutes & Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/14-December-2023#minutes-and-action-items)
-1. [Progress Reports](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/14-December-2023#progress-reports) <br>
-1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/14-December-2023#any-other-business)
+1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/11-Janaury-2024#introductions)
+1. [Minutes & Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/11-January-2024#minutes-and-action-items)
+1. [Progress Reports](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/11-January-2024#progress-reports) <br>
+1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/11-January-2024#any-other-business)
 
 ## Introductions
 ### Acknowledgement of Country
