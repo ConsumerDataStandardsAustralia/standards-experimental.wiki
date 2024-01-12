@@ -1,28 +1,3 @@
-[Skip to content](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-January-2024/_edit#start-of-content)
-https://github.com/ConsumerDataStandardsAustralia
-/
-[standards-experimental](https://github.com/ConsumerDataStandardsAustralia/standards-experimental)
-
-Type / to search
-
-[Code](https://github.com/ConsumerDataStandardsAustralia/standards-experimental)
-[Issues](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/issues)
-[Pull requests](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/pulls)
-[Actions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/actions)
-[Projects](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/projects)
-[Wiki](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki)
-[Security](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/security)
-[Insights](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/pulse)
-[Settings](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/settings)
-Editing 18 January 2024
- 
- 
-18 January 2024
-Write
-Preview
-    
-Edit mode: 
-Markdown
 #  Meeting Details
 
 **When:** Weekly every Thursday at 2pm-3pm AEDT <br> 
@@ -75,19 +50,3 @@ Attendees are invited to raise topics related to this experiment.
 
 ### Useful Links 
 View a number of informative and useful links in the [Consumer Data Standards Guide on Information Links](https://cdr-support.zendesk.com/hc/en-us/articles/900004637183).
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
-Edit message
-Write a small message here explaining this change. (Optional)
-Footer
-© 2024 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact](https://support.github.com/?tags=dotcom-footer)
-Manage cookies
-Do not share my personal information
-Editing 18 January 2024 · ConsumerDataStandardsAustralia/standards-experimental Wiki
