@@ -36,7 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-CX Team to design screens for the experiment and for research
+CX Team to design screens for the experiment and for research.
 
 ## Progress Reports
 ### Technical Update
