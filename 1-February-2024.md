@@ -44,7 +44,8 @@ Tech Team to provide an update on the Experimental Standards from a Tech perspec
 
 ### CX Update
 CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
-CX Team will also share back designed screens for experiment. 
+
+CX Team also aims to share back additional screens for experiment
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
