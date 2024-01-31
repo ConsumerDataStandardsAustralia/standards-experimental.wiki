@@ -36,6 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
+Participants to provide feedback on the [design screens](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination-experiment%3A-External-Collaboration?type=whiteboard&node-id=1065-6247)prior to the next meeting 
 CX Team to design screens for the experiment and for research.
 
 ## Progress Reports
