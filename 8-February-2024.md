@@ -36,14 +36,16 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-* TBC
+* CX Team to design artefacts for CX research including wireframes and research questions with accompanying hunches.  
+* Participants to share back their progress to the group at a future meeting or out of session 
 
 ## Progress Reports
 ### Technical Update
 Tech Team to provide an update on the Experimental Standards from a Tech perspective since the last meeting.  
 
 ### CX Update
-CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
+* CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
+* CX Team to share back wireframes for end-to-end customer journey that will be tested in research, as well as research questions
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
