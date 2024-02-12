@@ -36,7 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-* Participants to share feedback on the proposed Research Questions and the end-to-end account origination screens [here](https://austreasury-my.sharepoint.com/personal/terri_mclachlan_treasury_gov_au/_layouts/15/stream.aspx?id=%2Fpersonal%2Fterri%5Fmclachlan%5Ftreasury%5Fgov%5Fau%2FDocuments%2FRecordings%2FWeekly%20meeting%20%20Account%20Origination%20Experiment%20SECOFFICIAL%2D20240208%5F035629%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview&ga=1)
+* Participants to share feedback on the proposed Research Questions and the end-to-end account origination screens [here](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination-experiment%3A-External-Collaboration?type=whiteboard&node-id=0-1&t=C1XImn5Zvkchq2aU-0)
 
 ## Progress Reports
 ### Technical Update
