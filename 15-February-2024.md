@@ -44,7 +44,6 @@ Tech Team to provide an update on the Experimental Standards from a Tech perspec
 
 ### CX Update
 * CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
-* CX Team to share back wireframes for end-to-end customer journey that will be tested in research, as well as research questions
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
