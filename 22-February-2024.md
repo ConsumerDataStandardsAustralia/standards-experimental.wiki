@@ -40,7 +40,7 @@ No Action Items raised.
 
 ## Progress Reports
 ### Technical Update
-Tech Team to provide an update on the Experimental Standards from a Tech perspective since the last meeting.  
+* Tech Team to provide an update on the Experimental Standards from a Tech perspective since the last meeting.  
 
 ### CX Update
 * CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
