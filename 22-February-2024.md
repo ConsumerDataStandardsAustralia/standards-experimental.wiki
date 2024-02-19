@@ -36,7 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-* Participants to share feedback on the proposed Research Questions and the end-to-end account origination screens [here](https://www.figma.com/file/w9rN4D5C34bgFyO5nfgFWS/Account-origination-experiment%3A-External-Collaboration?type=whiteboard&node-id=0-1&t=C1XImn5Zvkchq2aU-0)
+No Action Items raised.
 
 ## Progress Reports
 ### Technical Update
