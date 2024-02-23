@@ -36,6 +36,9 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
+
+The following action item arose from the last meeting: 
+
 * Basiq to present their prototype 
 
 ## Progress Reports
