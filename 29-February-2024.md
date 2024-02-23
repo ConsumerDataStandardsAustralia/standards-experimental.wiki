@@ -39,7 +39,7 @@ A copy of the minutes from this meeting will be published here.
 
 The following action item arose from the last meeting: 
 
-* Basiq to present their prototype 
+* Basiq to present their prototype at the next meeting
 
 ## Progress Reports
 ### Technical Update
