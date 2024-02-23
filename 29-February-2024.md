@@ -36,7 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of the minutes from this meeting will be published here.  
 
 ### Action Items
-No Action Items raised.
+* Basiq to present their prototype 
 
 ## Progress Reports
 ### Technical Update
@@ -44,6 +44,9 @@ No Action Items raised.
 
 ### CX Update
 * CX Team to provide an update on the Experimental Standards from a CX perspective since the last meeting.  
+
+## Presentation
+Jon Denley from Basiq to present their prototype 
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
