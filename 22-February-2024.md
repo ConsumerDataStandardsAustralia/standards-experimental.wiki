@@ -33,7 +33,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Minutes and Action Items
 ### Minutes
-A copy of the minutes from this meeting will be published here.  
+The minutes are reviewed by committee members and feedback is incorporated into the published version.  Minutes will be available after the review process and be published here.
 
 ### Action Items
 No Action Items raised.
