@@ -33,7 +33,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Minutes and Action Items
 ### Minutes
-The minutes are reviewed by participants and feedback is incorporated into the published version.  Minutes will be available after the review process and be published here.
+The minutes are reviewed by participants and feedback is incorporated into the published version.  Minutes will be available after the review process and be published [here](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2024-03/240222_Meeting%20No%2018_Minutes.pdf).
 
 ### Action Items
 No Action Items raised.
