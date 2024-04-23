@@ -30,3 +30,4 @@
 * [28 March 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/28-March-2024)
 * [4 April 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/4-April-2024)
 * [11 April 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/11-April-2024)
+* [2 May 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/2-May-2024)
