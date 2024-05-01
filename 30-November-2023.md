@@ -33,7 +33,8 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Minutes and Action Items
 ### Minutes
-A copy of the minutes from this meeting will be published here.  
+A copy of the minutes from this meeting can be viewed [here](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/files/15175622/231130_Meeting.No.10_Minutes.docx)
+ 
 
 ### Action Items
 No Action Items arising from the last meeting.
