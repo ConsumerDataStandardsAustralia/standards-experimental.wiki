@@ -15,7 +15,7 @@ Weekly status meeting have been established to maintain momentum.  They are held
 ## Terms of Reference 
 The Terms of Reference can be viewed [here](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-11/Terms%20of%20Reference_Final.pdf).
 
-## Further Informati
+## Further Information
 * [Simple Account Origination Initial Experiment Proposal](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/files/15173256/Simple.Account.Origination.Experiment.-.Initial.Proposal.docx) - A initial proposal drafted to outline how the experiment would run
 * [Simple Bank Account Origination Standard](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html) - The current version of the experimental standard
 * [Consumer Data Standards - Experimental Standards](https://github.com/ConsumerDataStandardsAustralia/standards-experimental) - GitHub Repo
