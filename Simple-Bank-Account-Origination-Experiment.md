@@ -25,7 +25,7 @@ The Terms of Reference can be viewed [here](https://consumerdatastandards.gov.au
 
 ## Keep in touch
 
-**Technical Lead:** james.bligh@consumerdatastandards.gov.au <br>
+**Technical Lead:** mark.verstege@consumerdatastandards.gov.au <br>
 **CX Lead:**  michael.palmyre@consumerdatastandards.gov.au <br>
 **Project Manager:**  terri.mclachlan@consumerdatastandards.gov.au <br>
 
