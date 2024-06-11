@@ -16,7 +16,7 @@ Weekly status meeting have been established to maintain momentum.  They are held
 The Terms of Reference can be viewed [here](https://consumerdatastandards.gov.au/sites/consumerdatastandards.gov.au/files/2023-11/Terms%20of%20Reference_Final.pdf).
 
 ## Further Information
-* [Simple Account Origination Initial Experiment Proposal](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/files/15173256/Simple.Account.Origination.Experiment.-.Initial.Proposal.docx) - A initial proposal drafted to outline how the experiment would run
+* [Simple Account Origination Initial Experiment Proposal](https://github.com/user-attachments/files/15782459/Simple.Account.Origination.Experiment.-.Initial.Proposal.pdf) - A initial proposal drafted to outline how the experiment would run
 * [Simple Bank Account Origination Standard](https://consumerdatastandardsaustralia.github.io/standards-experimental/Standards/Simple-Bank-Account-Origination.html) - The current version of the experimental standard
 * [Consumer Data Standards - Experimental Standards](https://github.com/ConsumerDataStandardsAustralia/standards-experimental) - GitHub Repo
 * [Data Standards Body Web Site](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
