@@ -1,0 +1,31 @@
+## Introduction
+Welcome to the Data Standards Body (DSB) standards-Experimental wiki for the Energy Switching Experiment. 
+
+The purpose of this experiment is to assess the extent to which the existing CDR framework may facilitate and improve energy switching. This will include a focus on:
+* Whether the current data sharing framework can support energy switching
+* Any areas where the current data sharing framework would need to change in order to support energy switching
+* Pathways to providing voluntary instructions
+
+## Meetings
+Weekly meeting have been established to progress the experiment work.  They are held on a **<DAY>** from **14:00 to 15:00 AEDT** and are held via Microsoft Teams. 
+<br> 
+<br>Agendas, Action Items & Minutes from each meeting will be publicly available and can be accessed by the relevant meeting link.    
+
+## Terms of Reference 
+The Terms of Reference can be viewed [TBC](TBC).
+
+## Further Information
+* [Energy Switching Experiment Consultation](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) - Consultation for the experiment
+* [Energy Switching Standard](TBC) - The current version of the experimental standard
+* [Consumer Data Standards - Experimental Standards](https://github.com/ConsumerDataStandardsAustralia/standards-experimental) - GitHub Repo
+* [Data Standards Body Web Site](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
+* [Formal Standards Site](https://consumerdatastandardsaustralia.github.io/standards/) - The published contents of the standards in this repository. This is the formal documentation of the binding standards.
+* [CDR Register Design Documentation](https://consumerdatastandardsaustralia.github.io/standards) - The documentation for the CDR Register is incorporated into the Consumer Data Standards documentation.
+
+## Keep in touch
+
+**CX Lead:**  michael.palmyre@consumerdatastandards.gov.au <br>
+**Technical Architect:** hemang.rathod@dsb.gov.au <br>
+**Project Manager:**  TBC <br>
+
+
