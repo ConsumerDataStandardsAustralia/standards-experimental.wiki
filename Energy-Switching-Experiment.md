@@ -12,13 +12,13 @@ Regular meetings will be established to progress the experiment work. They are T
 <br>Agendas, meeting notes and any outputs will be publicly available and can be accessed by the relevant meeting link.   
 
 ## Terms of Reference 
-The Terms of Reference can be viewed [TBC](TBC).
+TBC
 
 ## Further Information
 * [Energy Switching Experiment Consultation (CP368)](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) - Consultation for the experiment
-* [Energy Switching Standard](TBC) - The current version of the experimental standard
+* Energy Switching Standard (TBC) - The current version of the experimental standard
 * [Consumer Data Standards - Experimental Standards](https://github.com/ConsumerDataStandardsAustralia/standards-experimental) - GitHub Repo
-* [Data Standards Body Web Site](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
+* [Data Standards Body Website](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
 * [Formal Standards Site](https://consumerdatastandardsaustralia.github.io/standards/) - The published contents of the standards in this repository. This is the formal documentation of the binding standards.
 * [CDR Register Design Documentation](https://consumerdatastandardsaustralia.github.io/standards) - The documentation for the CDR Register is incorporated into the Consumer Data Standards documentation.
 
