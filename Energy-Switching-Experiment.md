@@ -24,7 +24,7 @@ The Terms of Reference can be viewed [TBC](TBC).
 
 ## Keep in touch
 
-**DSB:** michael.palmyre@dsb.com.au; hemang.rathod@dsb.gov.au; eunice.ching@dsb.gov.au; [diana.runkle@dsb.gov.au](mailto:diana.runkle@dsb.gov.au)<br>
-**Treasury:** fiona.walker@treasury.gov.au; jake.roberts@treasury.gov.au
+**DSB:** [Michael Palmyre](mailto:michael.palmyre@dsb.com.au), [Hemang Rathod](mailto:hemang.rathod@dsb.gov.au), [Eunice Ching](mailto:eunice.ching@dsb.gov.au), [Diana Runkle](mailto:diana.runkle@dsb.gov.au)<br>
+**Treasury:** [Fiona Walker](mailto:fiona.walker@treasury.gov.au), [Jake Roberts](mailto:jake.roberts@treasury.gov.au)
 
 
