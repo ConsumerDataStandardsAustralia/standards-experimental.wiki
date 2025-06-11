@@ -3,8 +3,12 @@
 
 # Experiments
 * [Experiment 1: Simple Bank Account Origination](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Simple-Bank-Account-Origination-Experiment)
+* Experiment 2: Energy Switching - TBC
 
 # Meetings
+<details>
+<summary>Experiment 1: Account origination </summary>
+
 * [5 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/5-October-2023)
 * [10 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023)
 * [12 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/12-October-2023)
@@ -31,3 +35,9 @@
 * [4 April 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/4-April-2024)
 * [11 April 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/11-April-2024)
 * [2 May 2024](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/2-May-2024)
+</details>
+<details>
+<summary>Experiment 2: Energy Switching </summary>
+
+18 June 2025
+</details>
