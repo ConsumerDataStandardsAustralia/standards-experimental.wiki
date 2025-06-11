@@ -24,8 +24,8 @@ The Terms of Reference can be viewed [TBC](TBC).
 
 ## Keep in touch
 
-**CX Lead:**  michael.palmyre@consumerdatastandards.gov.au <br>
+**CX Team:**  michael.palmyre@dsb.gov.au (CX Lead), eunice.ching@dsb.gov.au, diana.runkle@dsb.gov.au  <br>
 **Technical Architect:** hemang.rathod@dsb.gov.au <br>
-**Project Manager:**  TBC <br>
+**Treasury contacts:**  fiona.walker@treasury.gov.au, jake.roberts@treasury.gov.au <br>
 
 
