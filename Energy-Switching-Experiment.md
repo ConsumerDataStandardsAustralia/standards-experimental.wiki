@@ -9,7 +9,7 @@ The purpose of this experiment is to assess the extent to which the existing CDR
 ## Meetings
 Regular meetings will be established to progress the experiment work. They are TBD and will be held via Microsoft Teams. The first session will be held on Wednesday 11 June 2025 from **10:00 to 12:00 AEDT**. 
 <br> 
-<br>Agendas, Action Items & Minutes from each meeting will be publicly available and can be accessed by the relevant meeting link.    
+<br>Agendas, meeting notes and any outputs will be publicly available and can be accessed by the relevant meeting link.   
 
 ## Terms of Reference 
 The Terms of Reference can be viewed [TBC](TBC).
