@@ -3,7 +3,7 @@
 
 # Experiments
 * [Experiment 1: Simple Bank Account Origination](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Simple-Bank-Account-Origination-Experiment)
-* Experiment 2: Energy Switching - TBC
+* [Experiment 2: Energy Switching](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Energy-Switching-Experiment)
 
 # Meetings
 <details>
