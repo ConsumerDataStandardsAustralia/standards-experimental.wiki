@@ -7,7 +7,7 @@
 
 # Meetings
 <details>
-<summary>Experiment 1: Account origination </summary>
+<summary>Experiment 1: Simple Bank Account Origination </summary>
 
 * [5 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/5-October-2023)
 * [10 October 2023](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/10-October-2023)
