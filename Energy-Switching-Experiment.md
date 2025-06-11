@@ -24,8 +24,7 @@ The Terms of Reference can be viewed [TBC](TBC).
 
 ## Keep in touch
 
-**CX Lead:**  michael.palmyre@dsb.gov.au <br>
-**Technical Architect:** hemang.rathod@dsb.gov.au <br>
-**Treasury contact:**  fiona.walker@treasury.gov.au <br>
+**DSB:** michael.palmyre@dsb.com.au; hemang.rathod@dsb.gov.au; eunice.ching@dsb.gov.au; [diana.runkle@dsb.gov.au](mailto:diana.runkle@dsb.gov.au)<br>
+**Treasury:** fiona.walker@treasury.gov.au; jake.roberts@treasury.gov.au
 
 
