@@ -16,7 +16,7 @@ TBC
 
 ## Further Information
 * [Energy Switching Experiment Consultation (CP368)](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) - Consultation for the experiment
-* Energy Switching Standard (TBC) - The current version of the experimental standard
+* [CDS Experimental Standards](https://consumerdatastandardsaustralia.github.io/standards-experimental/index.html) - The current version of the experimental standards
 * [Consumer Data Standards - Experimental Standards](https://github.com/ConsumerDataStandardsAustralia/standards-experimental) - GitHub Repo
 * [Data Standards Body Website](https://consumerdatastandards.gov.au/) - Contains additional information on the CDR and the DSB as well as notifications of the latest developments in the regime.
 * [Formal Standards Site](https://consumerdatastandardsaustralia.github.io/standards/) - The published contents of the standards in this repository. This is the formal documentation of the binding standards.
