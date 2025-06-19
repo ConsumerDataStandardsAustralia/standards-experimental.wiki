@@ -12,7 +12,7 @@ Regular meetings will be established to progress the experiment work. They are T
 <br>Agendas, meeting notes and any outputs will be publicly available and can be accessed by the relevant meeting link.   
 
 ## Terms of Reference 
-TBC
+The Terms of Reference can be viewed [here](https://github.com/user-attachments/files/20807909/Energy.Switching.Experiment_Terms.of.Reference.and.Code.of.Conduct_Final.pdf).
 
 ## Further Information
 * [Energy Switching Experiment Consultation (CP368)](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368) - Consultation for the experiment
