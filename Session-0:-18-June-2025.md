@@ -18,7 +18,7 @@ Video ID: 134 763 280 5 <br>
 
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#introductions)
-1. [General Meet and Greet](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-20255#general-meet-and-greet) 
+1. [General Meet and Greet](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#general-meet-and-greet) 
 1. [Experiment Overview](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#experiment-overview)
 1. [Establish Ways of Working](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#establish-ways-of-working) <br>
 1. [Current State Energy Switching](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#current-state-energy-switching) <br>
