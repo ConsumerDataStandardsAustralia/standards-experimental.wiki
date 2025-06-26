@@ -39,5 +39,5 @@
 <details>
 <summary>Experiment 2: Energy Switching </summary>
 
-* [18 June 2025](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025)
+* [Session 0: 18 June 2025](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025)
 </details>
