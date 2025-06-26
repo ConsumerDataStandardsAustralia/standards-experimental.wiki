@@ -2,9 +2,9 @@
 
 **When:** 03 July 2025 AEDT <br> 
 **Location:** Microsoft Teams <br>
-**Meeting Details:** Join on your computer, mobile app or room device 
+**Meeting Details:** Join on your computer, mobile app or room device <br>
 [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjVhNDJiNDctZmI2MC00MjhjLWEyNWMtNzllODQwNjRmZTll%40thread.v2/0?context=%7b%22Tid%22%3a%22e99d2042-c1e3-4d13-a60e-20d3bb39177c%22%2c%22Oid%22%3a%22a15ff12f-44bf-4f27-b830-560f66ae5709%22%7d) <br>
-Meeting ID: 489 191 083 814 9
+Meeting ID: 489 191 083 814 9 <br>
 Passcode: iD9bB3a5 <br><br>
 [Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting) <br><br>
 **Dial in by phone** <br>
