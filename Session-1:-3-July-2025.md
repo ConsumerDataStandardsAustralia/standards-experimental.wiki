@@ -42,7 +42,7 @@ The Action Items arising from the last meeting were:
 1. Publish [Terms of Reference](https://github.com/user-attachments/files/20807909/Energy.Switching.Experiment_Terms.of.Reference.and.Code.of.Conduct_Final.pdf). **[DSB]**
 1. Map out future state switching. **[DSB and active experiment participants]**
 
-## Current State Energy Switching
+## Future State Energy Switching
 Group to explore future energy plan switching processes. <br>
 Participants to present their view of how energy switching can work in the future, and how CDR plays a part. See [Task 2](https://www.figma.com/board/TWBJMBkWPowQRpKIBtdmup/CP368-%7C-Energy-Switching-Experiment?node-id=358-300&t=2GLSIbZxMlLX0Qjl-4) for details.<br>
 DSB to discuss their view of the future state experience. 
