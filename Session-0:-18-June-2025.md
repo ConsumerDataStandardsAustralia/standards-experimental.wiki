@@ -17,13 +17,13 @@ Video ID: 134 763 280 5 <br>
 [More info](https://pexip.me/teams/vc.govteams.gov.au/1347632805)
 
 # Agenda
-1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#introductions)
-1. [General Meet and Greet](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#general-meet-and-greet) 
-1. [Experiment Overview](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#experiment-overview)
-1. [Establish Ways of Working](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#establish-ways-of-working) <br>
-1. [Current State Energy Switching](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#current-state-energy-switching) <br>
-1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#next-steps)
-1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/18-June-2025#any-other-business)
+1. [Introductions](hhttps://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#introductions)
+1. [General Meet and Greet](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#general-meet-and-greet) 
+1. [Experiment Overview](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#experiment-overview)
+1. [Establish Ways of Working](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#establish-ways-of-working) <br>
+1. [Current State Energy Switching](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#current-state-energy-switching) <br>
+1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#next-steps)
+1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#any-other-business)
 
 ## Introductions
 ### Acknowledgement of Country
