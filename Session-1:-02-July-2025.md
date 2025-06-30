@@ -17,11 +17,11 @@ Video ID: 132 648 273 0 <br>
 [More info](https://pexip.me/teams/vc.govteams.gov.au/1347632805)
 
 # Agenda
-1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#introductions)
-1. [Meeting Notes and Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#meeting-notes-and-action-items) 
-1. [Future State Energy Switching](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#future-state-energy-switching) <br>
-1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#next-steps)
-1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-3-July-2025#any-other-business)
+1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-02-July-2025#introductions)
+1. [Meeting Notes and Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-02-July-2025#meeting-notes-and-action-items) 
+1. [Future State Energy Switching](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-02-July-2025#future-state-energy-switching) <br>
+1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-02-July-2025#next-steps)
+1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-1:-02-July-2025#any-other-business)
 
 ## Introductions
 ### Acknowledgement of Country
