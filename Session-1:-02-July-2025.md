@@ -48,7 +48,8 @@ Participants to present their view of how energy switching can work in the futur
 DSB to discuss their view of the future state experience. 
 
 ## Next Steps
-DSB to go over next session, and any related tasks. 
+DSB to go over next session, and any related tasks. <br>
+**To do:** Session 0 meeting minutes - to provide any comments by COB Friday 4 July 2025
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
