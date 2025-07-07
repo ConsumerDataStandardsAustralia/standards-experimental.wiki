@@ -18,6 +18,7 @@ Video ID: 134 763 280 5 <br>
 
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#introductions)
+1. [Meeting Notes](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#meeting-notes)
 1. [General Meet and Greet](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#general-meet-and-greet) 
 1. [Experiment Overview](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#experiment-overview)
 1. [Establish Ways of Working](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-0:-18-June-2025#establish-ways-of-working) <br>
@@ -32,6 +33,9 @@ We acknowledge the Traditional Custodians of the various lands on which we work 
 We pay our respects to Elders past, present and emerging, and recognise and celebrate the diversity of Aboriginal peoples and their ongoing cultures and connections to the lands and waters of Australia.
 ### House Keeping
 ****Recording:**** The meeting will be recorded for note taking purposes only. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@dsb.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
+
+## Meeting Notes
+A copy of this meeting's notes are published [here](https://github.com/user-attachments/files/21094720/Energy-Switching-Experiment_Session-0_18.06.25.pdf)
 
 ## General Meet and Greet
 Experiment participants to introduce themselves. 
