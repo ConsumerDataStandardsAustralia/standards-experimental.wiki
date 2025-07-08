@@ -36,7 +36,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 A copy of this meeting's notes will be published after the meeting.<br>
 #### Additional meeting notes
 * Session 0 meeting notes published <br>
-* Session 1 draft meeting notes circulated
+* Session 1 draft meeting notes circulated to experiment group for feedback 
 
 ### Action Items
 The Action Items arising from the last meeting were:
