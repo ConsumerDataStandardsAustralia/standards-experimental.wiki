@@ -49,7 +49,7 @@ Experiment group to discuss these opportunities and vote on effort vs value. <br
 Participants will be tasked with testing a particular opportunity between session. 
  
 ## Next Steps
-DSB to go over next session, and any related tasks. <br>
+DSB/TSY to go over next session, and any related tasks. <br>
 
 ## Any Other Business
 Attendees are invited to raise topics related to this experiment.
