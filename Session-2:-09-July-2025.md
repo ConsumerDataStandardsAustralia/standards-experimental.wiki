@@ -10,7 +10,7 @@ Passcode: gZ6zT9b8 <br><br>
 **Dial in by phone** <br>
 [+61 2 6188 4842,,2245791#](tel:+61261884842,,2245791#) Australia, Canberra
 [Find a local number](https://dialin.teams.microsoft.com/c993185a-0ca9-4103-8002-d99ecd3703aa?id=2245791)<br>
-Phone conference ID: 224 579 1# <br><br>
+Phone conference ID:  479 778 309# <br><br>
 **Join on a video conferencing device** <br>
 Tenant key: [teams@vc.govteams.gov.au](mailto:teams@vc.govteams.gov.au)<br>
 Video ID: 135 264 737 4 <br>
