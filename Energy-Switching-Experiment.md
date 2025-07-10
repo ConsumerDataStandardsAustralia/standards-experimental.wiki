@@ -7,7 +7,7 @@ The purpose of this experiment is to assess the extent to which the existing CDR
 * Pathways to providing voluntary instructions
 
 ## Meetings
-Regular meetings will be established to progress the experiment work. They will be held either weekly or fortnightly on **Wednesdays 10:00 to 12:00 AEDT** via Microsoft Teams. The first session will be held on Wednesday 11 June 2025. 
+Regular meetings will be established to progress the experiment work. They will be held either weekly or fortnightly on **Wednesdays 10:00 to 12:00 AEDT** via Microsoft Teams. 
 <br> 
 <br>Agendas, meeting notes and any outputs will be publicly available and can be accessed by the relevant meeting link.   
 
