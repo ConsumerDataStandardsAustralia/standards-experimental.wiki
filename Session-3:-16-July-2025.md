@@ -19,7 +19,7 @@ Video ID: 135 264 737 4 <br>
 # Agenda
 1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025#introductions)
 1. [Meeting Notes and Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025#meeting-notes-and-action-items) 
-1. [Experiment Opportunities](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025#opportunities-evaluation) <br>
+1. [Opportunity evaluation](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025#opportunity-evaluation) <br>
 1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025#next-steps)
 1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025#any-other-business)
 
