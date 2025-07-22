@@ -49,7 +49,8 @@ DSB to give an overview of Opportunity 2: Voluntary sharing of tariff data and O
 DSB/TSY to go over next session, and any related tasks. <br>
 
 ## Any Other Business
-Attendees are invited to raise topics related to this experiment.
+* CX to present first draft of wireframes
+* Attendees are invited to raise topics related to this experiment.
 
 ### Useful Links 
 * [Consultation Paper 368 - Energy Switching Experiment](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368)
