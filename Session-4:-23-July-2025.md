@@ -31,8 +31,7 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 ### House Keeping
 ****Recording:**** The meeting will be recorded for note taking purposes only. All recordings are kept securely, as are the transcripts which may be made from them. No identifying material shall be provided without the participant's consent. Participants may [contact@dsb.gov.au](mailto:contact@consumerdatastandards.gov.au) should they have any further questions or wish to have any material redacted from the record.
 ### Updates
-* Energy Australia has left the experiment due to scheduling conflicts <br>
-* Department of Climate Change, Energy, the Environment and Water (DCCEEW) has joined as a Government participant and will be observing/advising on these calls. 
+No updates
 
 ## Meeting Notes and Action Items
 ### Meeting Notes
