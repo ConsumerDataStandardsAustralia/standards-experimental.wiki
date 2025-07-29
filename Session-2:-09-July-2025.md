@@ -33,7 +33,8 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 
 ## Meeting Notes and Action Items
 ### Meeting Notes
-A copy of this meeting's notes will be published after the meeting.<br>
+A copy of this meeting's notes are published [here](https://github.com/user-attachments/files/21482748/Energy-Switching-Experiment_Session-2_09.07.25.pdf).
+<br>
 #### Additional meeting notes
 * Session 0 meeting notes published <br>
 * Session 1 draft meeting notes circulated to experiment group for feedback 
