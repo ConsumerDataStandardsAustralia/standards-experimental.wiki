@@ -41,9 +41,9 @@ A copy of this meeting's notes will be published after the meeting.<br>
 No action items
 
 ## Opportunity Evaluation
-Experiment group to discuss their findings for Opportunity 2: Voluntary sharing of tariff data and Opportunity 3: Further standardising PRD. Groups to present answers to the test questions. <br>
-DSB to go through updated wireframes and/or answer questions for finalisation. <br>
-DSB to give an overview of Opportunity 4: EIC, including possible test questions. Group to provide feedback.
+- Experiment group to discuss their findings for Opportunity 2: Voluntary sharing of tariff data and Opportunity 3: Further standardising PRD. Groups to present answers to the test questions. <br>
+- DSB to go through updated wireframes and/or answer questions for finalisation. <br>
+- DSB to give an overview of Opportunity 4: EIC, including possible test questions. Group to provide feedback.
  
 ## Next Steps
 DSB/TSY to go over next session, and any related tasks. <br>
