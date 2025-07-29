@@ -37,6 +37,8 @@ No updates
 ### Meeting Notes
 A copy of this meeting's notes will be published after the meeting.<br>
 
+Session 2 meeting notes have been published [here](https://github.com/user-attachments/files/21482748/Energy-Switching-Experiment_Session-2_09.07.25.pdf).<br>
+
 ### Action Items
 No action items
 
