@@ -50,10 +50,10 @@ No action items
 
 ## Opportunity Evaluation
 * Experiment group to discuss their findings for Opportunity 4: EIC indication and provision. Groups to present answers to the test questions. <br>
-* DSB to give an overview of Opportunity 5: Digital ID and Opportunity 6: Consent continuity, including possible test questions.
+* DSB to give an overview of Opportunity 5: Digital ID and Opportunity 7: Consent continuity, including possible test questions.
 
 ## Next Steps
-* Participants to prepare responses for Opportunity 5: Digital ID and Opportunity 6: Consent continuity test questions.
+* Participants to prepare responses for Opportunity 5: Digital ID and Opportunity 7: Consent continuity test questions.
  
 ### Useful Links 
 * [Consultation Paper 368 - Energy Switching Experiment](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368)
