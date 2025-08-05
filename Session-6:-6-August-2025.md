@@ -1,6 +1,6 @@
 #  Meeting Details
 
-**When:** 30 July 2025 AEDT <br> 
+**When:** 6 August 2025 AEDT <br> 
 **Location:** Microsoft Teams <br>
 **Meeting Details:** Join on your computer, mobile app or room device <br>
 [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGRjMzE1YmYtOTBmNS00MTU4LWJhNjMtY2ZlZTQ5ZTFjMmFj%40thread.v2/0?context=%7b%22Tid%22%3a%22214f1646-2021-47cc-8397-e3d3a7ba7d9d%22%2c%22Oid%22%3a%226aac1371-145a-496d-8fda-39700c65f7e0%22%7d) <br>
@@ -44,15 +44,16 @@ No action items
 
 ## Any Other Business
 * Research update
-
-## Next Steps
-* Sessions 7 - shifted from Aug 13th to Aug 14th 10-12.  Meeting invite placeholder sent as E controls the current invite and is on holidays.
+* Sessions 7 - shifted from Aug 13th to Aug 14th, 10am-12pm. Meeting invite placeholder sent.  Current invite to be updated once possible.
 * Session 8 (final session) - will be held Aug 27th, giving a 2 week break for report and business case drafting.  Further instructions will come in Session 7. This means there will not be a formal session on Aug 21rst as previously mentioned.
-* AER’s Tariff 101 - will be held during the week of the 18th informally, and we invite anyone to attend that can.  A meeting invite will be sent once a new time can be confirmed with AER. 
+* AER’s Tariff 101 will be held during the week of the 18th as an informal session.  We invite anyone to attend that can. A meeting invite will be sent once a new time is confirmed with AER. 
 
 ## Opportunity Evaluation
-- Experiment group to discuss their findings for Opportunity 4: EIC indication and provision. Groups to present answers to the test questions. <br>
-- DSB to give an overview of Opportunity 5: Digital ID and Opportunity 6: Consent contuinity, including possible test questions. Group to provide feedback.
+* Experiment group to discuss their findings for Opportunity 4: EIC indication and provision. Groups to present answers to the test questions. <br>
+* DSB to give an overview of Opportunity 5: Digital ID and Opportunity 6: Consent continuity, including possible test questions.
+
+## Next Steps
+* Participants to prepare responses for Opportunity 5: Digital ID and Opportunity 6: Consent continuity test questions.
  
 ### Useful Links 
 * [Consultation Paper 368 - Energy Switching Experiment](https://github.com/ConsumerDataStandardsAustralia/standards/issues/368)
