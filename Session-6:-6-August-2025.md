@@ -17,11 +17,12 @@ Video ID: 136 226 708 0 <br>
 [More info](https://vc.treasury.gov.au/teams/?conf=1362267080&ivr=teams&d=vc.treasury.gov.au&ip=20.37.11.144&test=test_call&prefix=555&w)
 
 # Agenda
-1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-5:-30-July-2025#introductions)
-1. [Meeting Notes and Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-5:-30-July-2025#meeting-notes-and-action-items) 
-1. [Opportunity evaluation](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-5:-30-July-2025#opportunity-evaluation) <br>
-1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-5:-30-July-2025#next-steps)
-1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-5:-30-July-2025#any-other-business)
+1. [Introductions](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-6:-6-August-2025#introductions)
+1. [Meeting Notes and Action Items](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-6:-6-August-2025#meeting-notes-and-action-items) 
+1. [Any Other Business](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-6:-6-August-2025#any-other-business)
+1. [Opportunity evaluation](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-6:-6-August-2025#opportunity-evaluation) <br>
+1. [Next Steps](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-6:-6-August-2025#next-steps)
+
 
 ## Introductions
 ### Acknowledgement of Country
@@ -37,7 +38,6 @@ No updates
 ### Meeting Notes
 A copy of this meeting's notes will be published after the meeting.<br>
 
-Session 3 meeting notes have been published [here](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-3:-16-July-2025).<br>
 
 ### Action Items
 No action items
