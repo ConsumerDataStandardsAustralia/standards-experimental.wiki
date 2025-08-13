@@ -46,4 +46,5 @@
 * [Session 4: 23 July 2025](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-4:-23-July-2025)
 * [Session 5: 30 July 2025](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-5:-30-July-2025)
 * [Session 6: 6 August 2025](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-6:-6-August-2025)
+* [Session 7: 14 August 2025](https://github.com/ConsumerDataStandardsAustralia/standards-experimental/wiki/Session-7:-14-August-2025)
 </details>
