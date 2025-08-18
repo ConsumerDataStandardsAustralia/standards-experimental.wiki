@@ -35,7 +35,7 @@ No updates
 
 ## Meeting Notes and Action Items
 ### Meeting Notes
-A copy of this meeting's notes will be published after the meeting.<br>
+A copy of this meeting's notes is published [here](https://github.com/user-attachments/files/21828481/Energy-Switching-Experiment_Session-4_23.07.2025.pdf)<br>
 
 ### Action Items
 No action items
