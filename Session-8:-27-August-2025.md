@@ -43,9 +43,9 @@ We pay our respects to Elders past, present and emerging, and recognise and cele
 * Session 7 meeting notes: Any feedback to these notes? If not, we can publish. 
 
 ## Experiment Assessments
-Experiment group to discuss their overall views of the experiment: 
-* Would they use CDR to enable switching?
-* Which opportunities do they consider valuable?
+Experiment group to discuss their responses to the Experiment Assessments at high level: 
+* Thoughts on CDR-facilitate energy switching
+* Which opportunities is consider valuable?
 
 ## Next Steps
 * DSB to go through proposed structure of the report
