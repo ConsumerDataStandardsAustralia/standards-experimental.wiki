@@ -9,7 +9,7 @@ The purpose of this experiment is to assess the extent to which the existing CDR
 ## Meetings
 Regular meetings will be established to progress the experiment work. They will be held either weekly or fortnightly on **Wednesdays 10:00 to 12:00 AEDT** via Microsoft Teams. 
 <br> 
-<br>Agendas, meeting notes and any outputs will be publicly available and can be accessed by the relevant meeting link.   
+<br>Agendas, meeting notes and any outputs will be publicly available and can be accessed by the relevant meeting link on the hand side.    
 
 ## Terms of Reference 
 The Terms of Reference can be viewed [here](https://github.com/user-attachments/files/20807909/Energy.Switching.Experiment_Terms.of.Reference.and.Code.of.Conduct_Final.pdf).
